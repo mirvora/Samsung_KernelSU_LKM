@@ -1,15 +1,15 @@
 name: set kernel name
-description: add wild and remove dirty from kernel name
+description: add mirvora and remove dirty from kernel name
 
 runs:
  using: composite
  steps:
-  - name: add wild to kernel name
+  - name: add mirvora to kernel name
     shell: bash
     run: |
      cd "$COMMON"
 
-     sed -i '$s|echo "\$res"|echo "\$res-Wild"|' ./scripts/setlocalversion
+     sed -i '$s|echo "\$res"|echo "\$res-mirvora"|' ./scripts/setlocalversion
 
   - name: remove dirty flag
     shell: bash
